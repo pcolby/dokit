@@ -511,7 +511,7 @@
 <span id="L416"><span class="lineNum">     416</span> <span class="tlaGNC">         301 :         metadata.timestamp       = qFromLittleEndian&lt;quint32&gt;(value.mid(19,4).constData());</span></span>
 <span id="L417"><span class="lineNum">     417</span> <span class="tlaGNC">         128 :     } else {</span></span>
 <span id="L418"><span class="lineNum">     418</span> <span class="tlaGNC">         409 :         qCWarning(lc).noquote() &lt;&lt; tr(&quot;Cannot decode metadata of %n byte/s: %1&quot;, nullptr, value.size())</span></span>
-<span id="L419"><span class="lineNum">     419</span> <span class="tlaGNC">         331 :             .arg(toHexString(value));</span></span>
+<span id="L419"><span class="lineNum">     419</span> <span class="tlaGNC">         327 :             .arg(toHexString(value));</span></span>
 <span id="L420"><span class="lineNum">     420</span> <span class="tlaGNC">         128 :     }</span></span>
 <span id="L421"><span class="lineNum">     421</span> <span class="tlaGNC">         384 :     return metadata;</span></span>
 <span id="L422"><span class="lineNum">     422</span> <span class="tlaGNC">         640 : }</span></span>
@@ -524,7 +524,7 @@
 <span id="L429"><span class="lineNum">     429</span> <span class="tlaGNC">         792 :     DataLoggerService::Samples samples;</span></span>
 <span id="L430"><span class="lineNum">     430</span> <span class="tlaGNC">         924 :     if ((value.size()%2) != 0) {</span></span>
 <span id="L431"><span class="lineNum">     431</span> <span class="tlaGNC">         413 :         qCWarning(lc).noquote() &lt;&lt; tr(&quot;Samples value has odd size %1 (should be even): %2&quot;)</span></span>
-<span id="L432"><span class="lineNum">     432</span> <span class="tlaGNC">         381 :             .arg(value.size()).arg(toHexString(value));</span></span>
+<span id="L432"><span class="lineNum">     432</span> <span class="tlaGNC">         377 :             .arg(value.size()).arg(toHexString(value));</span></span>
 <span id="L433"><span class="lineNum">     433</span> <span class="tlaGNC">         138 :         return samples;</span></span>
 <span id="L434"><span class="lineNum">     434</span> <span class="tlaGNC">         128 :     }</span></span>
 <span id="L435"><span class="lineNum">     435</span> <span class="tlaGNC">        2772 :     while ((samples.size()*2) &lt; value.size()) {</span></span>

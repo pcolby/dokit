@@ -737,7 +737,7 @@
 <span id="L642"><span class="lineNum">     642</span> <span class="tlaGNC">         414 :         return status;</span></span>
 <span id="L643"><span class="lineNum">     643</span> <span class="tlaGNC">         256 :     }</span></span>
 <span id="L644"><span class="lineNum">     644</span>              : </span>
-<span id="L645"><span class="lineNum">     645</span> <span class="tlaGNC">        2464 :     status.deviceStatus = static_cast&lt;StatusService::DeviceStatus&gt;(value.at(0));</span></span>
+<span id="L645"><span class="lineNum">     645</span> <span class="tlaGNC">        2541 :     status.deviceStatus = static_cast&lt;StatusService::DeviceStatus&gt;(value.at(0));</span></span>
 <span id="L646"><span class="lineNum">     646</span> <span class="tlaGNC">        3311 :     status.batteryVoltage = qFromLittleEndian&lt;float&gt;(value.mid(1,4).constData());</span></span>
 <span id="L647"><span class="lineNum">     647</span> <span class="tlaGNC">        2541 :     if (value.size() &gt;= 6) { // Battery Status added to Pokit API docs v1.00.</span></span>
 <span id="L648"><span class="lineNum">     648</span> <span class="tlaGNC">        2310 :         status.batteryStatus = static_cast&lt;StatusService::BatteryStatus&gt;(value.at(5));</span></span>

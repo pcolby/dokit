@@ -124,8 +124,8 @@
 <span id="L29"><span class="lineNum">      29</span> <span class="tlaGNC">         206 : bool DeviceCommand::start()</span></span>
 <span id="L30"><span class="lineNum">      30</span> <span class="tlaGNC">         112 : {</span></span>
 <span id="L31"><span class="lineNum">      31</span> <span class="tlaGNC">         634 :     qCInfo(lc).noquote() &lt;&lt; ((deviceToScanFor.isNull())</span></span>
-<span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">         421 :         ? tr(&quot;Looking for first available Pokit device...&quot;)</span></span>
-<span id="L33"><span class="lineNum">      33</span> <span class="tlaGNC">         594 :         : tr(R&quot;(Looking for device &quot;%1&quot;...)&quot;).arg(deviceToScanFor));</span></span>
+<span id="L32"><span class="lineNum">      32</span> <span class="tlaGNC">         418 :         ? tr(&quot;Looking for first available Pokit device...&quot;)</span></span>
+<span id="L33"><span class="lineNum">      33</span> <span class="tlaGNC">         596 :         : tr(R&quot;(Looking for device &quot;%1&quot;...)&quot;).arg(deviceToScanFor));</span></span>
 <span id="L34"><span class="lineNum">      34</span> <span class="tlaGNC">         318 :     discoveryAgent-&gt;start();</span></span>
 <span id="L35"><span class="lineNum">      35</span> <span class="tlaGNC">         318 :     return true;</span></span>
 <span id="L36"><span class="lineNum">      36</span> <span class="tlaGNC">         112 : }</span></span>
@@ -441,7 +441,7 @@
 <span id="L346"><span class="lineNum">     346</span> <span class="tlaUNC">           0 :         return;</span></span>
 <span id="L347"><span class="lineNum">     347</span> <span class="tlaUNC">           0 :     }</span></span>
 <span id="L348"><span class="lineNum">     348</span>              : </span>
-<span id="L349"><span class="lineNum">     349</span> <span class="tlaGNC">         444 :     if ((deviceToScanFor.isEmpty()) || (deviceToScanFor == info.name()) ||</span></span>
+<span id="L349"><span class="lineNum">     349</span> <span class="tlaGNC">         454 :     if ((deviceToScanFor.isEmpty()) || (deviceToScanFor == info.name()) ||</span></span>
 <span id="L350"><span class="lineNum">     350</span> <span class="tlaGNC">         544 :         ((!info.address().isNull()) &amp;&amp; (info.address() == QBluetoothAddress(deviceToScanFor))) ||</span></span>
 <span id="L351"><span class="lineNum">     351</span> <span class="tlaGNC">         334 :         ((!info.deviceUuid().isNull()) &amp;&amp; (info.deviceUuid() == QBluetoothUuid(deviceToScanFor))))</span></span>
 <span id="L352"><span class="lineNum">     352</span> <span class="tlaUNC">           0 :     {</span></span>
@@ -487,8 +487,8 @@
 <span id="L392"><span class="lineNum">     392</span> <span class="tlaGNC">         256 : {</span></span>
 <span id="L393"><span class="lineNum">     393</span> <span class="tlaGNC">         462 :     if (!device) {</span></span>
 <span id="L394"><span class="lineNum">     394</span> <span class="tlaGNC">         778 :         qCWarning(lc).noquote() &lt;&lt; ((deviceToScanFor.isNull())</span></span>
-<span id="L395"><span class="lineNum">     395</span> <span class="tlaGNC">         565 :             ? tr(&quot;Failed to find any Pokit device.&quot;)</span></span>
-<span id="L396"><span class="lineNum">     396</span> <span class="tlaGNC">         738 :             : tr(R&quot;(Failed to find device &quot;%1&quot;.)&quot;).arg(deviceToScanFor));</span></span>
+<span id="L395"><span class="lineNum">     395</span> <span class="tlaGNC">         562 :             ? tr(&quot;Failed to find any Pokit device.&quot;)</span></span>
+<span id="L396"><span class="lineNum">     396</span> <span class="tlaGNC">         740 :             : tr(R&quot;(Failed to find device &quot;%1&quot;.)&quot;).arg(deviceToScanFor));</span></span>
 <span id="L397"><span class="lineNum">     397</span> <span class="tlaGNC">         298 :         QCoreApplication::exit(EXIT_FAILURE);</span></span>
 <span id="L398"><span class="lineNum">     398</span> <span class="tlaGNC">         256 :     }</span></span>
 <span id="L399"><span class="lineNum">     399</span> <span class="tlaGNC">         462 : }</span></span>

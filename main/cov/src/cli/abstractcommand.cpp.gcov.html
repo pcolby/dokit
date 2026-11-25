@@ -227,8 +227,8 @@
 <span id="L132"><span class="lineNum">     132</span>              :  */</span>
 <span id="L133"><span class="lineNum">     133</span> <span class="tlaGNC">       12019 : QString AbstractCommand::escapeCsvField(const QString &amp;field)</span></span>
 <span id="L134"><span class="lineNum">     134</span> <span class="tlaGNC">        8786 : {</span></span>
-<span id="L135"><span class="lineNum">     135</span> <span class="tlaGNC">       48400 :     if (field.contains(','_L1) || field.contains('\r'_L1) || field.contains('&quot;'_L1) || field.contains('\n'_L1)) {</span></span>
-<span id="L136"><span class="lineNum">     136</span> <span class="tlaGNC">         552 :         return uR&quot;(&quot;%1&quot;)&quot;_s.arg(QString(field).replace('&quot;'_L1, uR&quot;(&quot;&quot;)&quot;_s));</span></span>
+<span id="L135"><span class="lineNum">     135</span> <span class="tlaGNC">       49800 :     if (field.contains(','_L1) || field.contains('\r'_L1) || field.contains('&quot;'_L1) || field.contains('\n'_L1)) {</span></span>
+<span id="L136"><span class="lineNum">     136</span> <span class="tlaGNC">         544 :         return uR&quot;(&quot;%1&quot;)&quot;_s.arg(QString(field).replace('&quot;'_L1, uR&quot;(&quot;&quot;)&quot;_s));</span></span>
 <span id="L137"><span class="lineNum">     137</span> <span class="tlaGNC">        8530 :     } else return field;</span></span>
 <span id="L138"><span class="lineNum">     138</span> <span class="tlaGNC">        8786 : }</span></span>
 <span id="L139"><span class="lineNum">     139</span>              : </span>
@@ -426,7 +426,7 @@
 <span id="L331"><span class="lineNum">     331</span> <span class="tlaGNC">       50239 :     if (parser.isSet(u&quot;timeout&quot;_s)) {</span></span>
 <span id="L332"><span class="lineNum">     332</span> <span class="tlaGNC">        4160 :         const quint32 timeout = parseNumber&lt;std::milli&gt;(parser.value(u&quot;timeout&quot;_s), u&quot;s&quot;_s, 500);</span></span>
 <span id="L333"><span class="lineNum">     333</span> <span class="tlaGNC">        3003 :         if (timeout == 0) {</span></span>
-<span id="L334"><span class="lineNum">     334</span> <span class="tlaGNC">        2166 :             errors.append(tr(&quot;Invalid timeout: %1&quot;).arg(parser.value(u&quot;timeout&quot;_s)));</span></span>
+<span id="L334"><span class="lineNum">     334</span> <span class="tlaGNC">        2148 :             errors.append(tr(&quot;Invalid timeout: %1&quot;).arg(parser.value(u&quot;timeout&quot;_s)));</span></span>
 <span id="L335"><span class="lineNum">     335</span> <span class="tlaGNC">        1617 :         } else if (discoveryAgent-&gt;lowEnergyDiscoveryTimeout() == -1) {</span></span>
 <span id="L336"><span class="lineNum">     336</span> <span class="tlaGNC">        1078 :             qCWarning(lc).noquote() &lt;&lt; tr(&quot;Platform does not support Bluetooth scan timeout&quot;);</span></span>
 <span id="L337"><span class="lineNum">     337</span> <span class="tlaGNC">         896 :         } else {</span></span>

@@ -181,7 +181,7 @@
 <span id="L86"><span class="lineNum">      86</span> <span class="tlaGNC">         462 :         settings.mode = MultimeterService::Mode::Capacitance;</span></span>
 <span id="L87"><span class="lineNum">      87</span> <span class="tlaGNC">         462 :         minRangeFunc = minCapacitanceRange;</span></span>
 <span id="L88"><span class="lineNum">      88</span> <span class="tlaGNC">         256 :     } else {</span></span>
-<span id="L89"><span class="lineNum">      89</span> <span class="tlaGNC">         361 :         errors.append(tr(&quot;Unknown meter mode: %1&quot;).arg(parser.value(u&quot;mode&quot;_s)));</span></span>
+<span id="L89"><span class="lineNum">      89</span> <span class="tlaGNC">         358 :         errors.append(tr(&quot;Unknown meter mode: %1&quot;).arg(parser.value(u&quot;mode&quot;_s)));</span></span>
 <span id="L90"><span class="lineNum">      90</span> <span class="tlaGNC">         128 :         return errors;</span></span>
 <span id="L91"><span class="lineNum">      91</span> <span class="tlaGNC">         920 :     }</span></span>
 <span id="L92"><span class="lineNum">      92</span>              : </span>
@@ -353,7 +353,7 @@
 <span id="L258"><span class="lineNum">     258</span> <span class="tlaGNC">        6201 :         for (; showCsvHeader; showCsvHeader = false) {</span></span>
 <span id="L259"><span class="lineNum">     259</span> <span class="tlaGNC">        3206 :             std::cout &lt;&lt; qUtf8Printable(tr(&quot;mode,value,unit,status,range\n&quot;));</span></span>
 <span id="L260"><span class="lineNum">     260</span> <span class="tlaGNC">         784 :         }</span></span>
-<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">        9800 :         std::cout &lt;&lt; qUtf8Printable(QString::fromLatin1(&quot;%1,%2,%3,%4,%5\n&quot;)</span></span>
+<span id="L261"><span class="lineNum">     261</span> <span class="tlaGNC">        9725 :         std::cout &lt;&lt; qUtf8Printable(QString::fromLatin1(&quot;%1,%2,%3,%4,%5\n&quot;)</span></span>
 <span id="L262"><span class="lineNum">     262</span> <span class="tlaGNC">        1400 :             .arg(escapeCsvField(MultimeterService::toString(reading.mode)))</span></span>
 <span id="L263"><span class="lineNum">     263</span> <span class="tlaGNC">        1400 :             .arg(reading.value, 0, 'f').arg(unit, status, range)</span></span>
 <span id="L264"><span class="lineNum">     264</span> <span class="tlaGNC">        1400 :             );</span></span>
@@ -374,12 +374,12 @@
 <span id="L279"><span class="lineNum">     279</span> <span class="tlaGNC">        6550 :         std::cout &lt;&lt; QJsonDocument(object).toJson().toStdString();</span></span>
 <span id="L280"><span class="lineNum">     280</span> <span class="tlaGNC">        3975 :     }   break;</span></span>
 <span id="L281"><span class="lineNum">     281</span> <span class="tlaGNC">        3975 :     case OutputFormat::Text:</span></span>
-<span id="L282"><span class="lineNum">     282</span> <span class="tlaGNC">        8225 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Mode:   %1 (0x%2)\n&quot;).arg(MultimeterService::toString(reading.mode))</span></span>
+<span id="L282"><span class="lineNum">     282</span> <span class="tlaGNC">        8125 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Mode:   %1 (0x%2)\n&quot;).arg(MultimeterService::toString(reading.mode))</span></span>
 <span id="L283"><span class="lineNum">     283</span> <span class="tlaGNC">        1400 :             .arg((quint8)reading.mode,2,16,'0'_L1));</span></span>
 <span id="L284"><span class="lineNum">     284</span> <span class="tlaGNC">        8800 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Value:  %1 %2\n&quot;).arg(reading.value,0,'f').arg(unit));</span></span>
 <span id="L285"><span class="lineNum">     285</span> <span class="tlaGNC">        7475 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Status: %1 (0x%2)\n&quot;).arg(status)</span></span>
 <span id="L286"><span class="lineNum">     286</span> <span class="tlaGNC">        1400 :             .arg((quint8)reading.status,2,16,'0'_L1));</span></span>
-<span id="L287"><span class="lineNum">     287</span> <span class="tlaGNC">        6825 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Range:  %1 (0x%2)\n&quot;).arg(range)</span></span>
+<span id="L287"><span class="lineNum">     287</span> <span class="tlaGNC">        6925 :         std::cout &lt;&lt; qUtf8Printable(tr(&quot;Range:  %1 (0x%2)\n&quot;).arg(range)</span></span>
 <span id="L288"><span class="lineNum">     288</span> <span class="tlaGNC">        1400 :             .arg((quint8)reading.range,2,16,'0'_L1));</span></span>
 <span id="L289"><span class="lineNum">     289</span> <span class="tlaGNC">        3975 :         break;</span></span>
 <span id="L290"><span class="lineNum">     290</span> <span class="tlaGNC">        4200 :     }</span></span>
