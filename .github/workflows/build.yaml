@@ -247,7 +247,7 @@ jobs:
       MATRIX_CC: ${{ matrix.cc }}
       MATRIX_OS: ${{ matrix.os }}
       MATRIX_QT: ${{ matrix.qt }}
-    timeout-minutes: 30 # Often need more than 15 minutes on macos-*-intel runners.
+    timeout-minutes: ${{ case(endsWith(matrix.os, '-intel'), 30, 15) }} # Intel runners often need longer.
     strategy:
       fail-fast: false
       matrix:
@@ -303,6 +303,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install lcov
+        if: ${{ !endsWith(matrix.os, '-intel') }}
         run: brew install bash lcov
       - name: Install Qt
         uses: jurplel/install-qt-action@v4
@@ -351,13 +352,14 @@ jobs:
             tee -a "${GITHUB_ENV}" <<< "LLVM_COV=${llvmPrefix}/bin/llvm-cov"
             tee -a "${GITHUB_ENV}" <<< "LLVM_PROFDATA=${llvmPrefix}/bin/llvm-profdata"
           fi
-      - name: Build # \todo Split this into separate 'Generate buildsystem' and 'Build' steps.
+      - name: Generate buildsystem
         id: build
         env:
           PROJECT_BUILD_ID: "${{ github.run_number }}.${{ matrix.os }}.${{ steps.arch.outputs.buildId }}.\
             ${{ matrix.cc }}.qt-${{ matrix.qt }}"
         run: |
           # With coverage instrumentation.
+          [[ "${MATRIX_OS}" == *'-intel' ]] ||
           cmake -D CMAKE_BUILD_TYPE=Release \
                 -D CODECOV_GCOV="${GCOV:-}" \
                 -D ENABLE_COVERAGE=true \
@@ -373,20 +375,26 @@ jobs:
           tee -a "${GITHUB_OUTPUT}" <<< "dokitVersion=$(cat "${RUNNER_TEMP}/release/version.txt" || :)"
           { echo -n 'tap='; [[ "${MATRIX_QT}" =~ ^5\.1[2-9]|6 ]] && echo true || echo false; } |
             tee -a "${GITHUB_OUTPUT}"
+      - name: Build w/ coverage instrumentation
+        if: ${{ !endsWith(matrix.os, '-intel') }}
+        run: |
           cmake --build "${RUNNER_TEMP}/coverage" -- VERBOSE=1
-          cmake --build "${RUNNER_TEMP}/release" -- VERBOSE=1
           "${RUNNER_TEMP}/coverage/src/cli/dokit.app/Contents/MacOS/dokit" --version
+      - name: Build w/o coverage instrumentation
+        run: |
+          cmake --build "${RUNNER_TEMP}/release" -- VERBOSE=1
           "${RUNNER_TEMP}/release/src/cli/dokit.app/Contents/MacOS/dokit" --version
       - name: Check Info.plist
         run: plutil -lint "${RUNNER_TEMP}/release/src/cli/dokit.app/Contents/Info.plist"
       - name: Test w/ coverage
+        if: ${{ !endsWith(matrix.os, '-intel') }}
         run: ctest --output-on-failure --test-dir "${RUNNER_TEMP}/coverage" --verbose
         timeout-minutes: 2 # Occasionally need more than 1 minute on macos runners.
       - name: Test w/o coverage
         run: ctest --output-on-failure --test-dir "${RUNNER_TEMP}/release" --verbose
         timeout-minutes: 2 # Occasionally need more than 1 minute on macos runners.
       - name: Test localisations
-        if: startsWith(matrix.qt, '6')
+        if: startsWith(matrix.qt, '6') && !endsWith(matrix.os, '-intel') # Requires modern Bash.
         run: |
           declare -Ar languages=(
             [en_AU]='Australia|Unrecognised'
@@ -409,8 +417,10 @@ jobs:
         if: matrix.cc == 'gcc'
         run: echo 'check_data_consistency = 0' >> "${HOME}/.lcovrc"
       - name: Collate test coverage
+        if: ${{ !endsWith(matrix.os, '-intel') }}
         run: cmake --build "${RUNNER_TEMP}/coverage" --target coverage
       - name: Upload test results
+        if: fromJSON(steps.build.outputs.tap) || !endsWith(matrix.os, '-intel')
         uses: actions/upload-artifact@v7
         with:
           name: test-results-${{ steps.build.outputs.dokitVersion }}
@@ -421,7 +431,7 @@ jobs:
             ${{ runner.temp }}/release/test/**/*.tap
           if-no-files-found: error
       - name: Report parallel coverage to Codacy
-        if: github.event_name == 'push' && github.actor != 'dependabot[bot]'
+        if: github.event_name == 'push' && github.actor != 'dependabot[bot]' && !endsWith(matrix.os, '-intel')
         env:
           CODACY_PROJECT_TOKEN: ${{ secrets.CODACY_PROJECT_TOKEN }}
         run: >
