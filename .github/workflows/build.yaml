@@ -49,6 +49,7 @@ jobs:
           - 6.10.3
           - 6.11.3
           - 6.12.1
+          - 6.13.0
         os:
           - 22.04
           - 24.04
@@ -80,6 +81,7 @@ jobs:
           - { qt: 6.10.3,  arch: arm64, os: 22.04 }
           - { qt: 6.11.3,  arch: arm64, os: 22.04 }
           - { qt: 6.12.1,  arch: arm64, os: 22.04 }
+          - { qt: 6.13.0,  arch: arm64, os: 22.04 }
     steps:
       - name: Upgrade OS
         run: |
@@ -270,6 +272,7 @@ jobs:
           - 6.10.3
           - 6.11.3
           - 6.12.1
+          - 6.13.0
         os:
           - macos-15
           - macos-15-intel
@@ -300,6 +303,10 @@ jobs:
           - { qt: '6.10.3', cc: gcc }
           - { qt: '6.11.3', cc: gcc }
           - { qt: '6.12.1', cc: gcc }
+          - { qt: '6.13.0', cc: gcc }
+          # Exclude Qt 6.13+ on Intel-based Macs, as Qt stopped shipping Universal binaries in 6.13.0.
+          - { qt: '6.13.0', os: macos-15-intel }
+          - { qt: '6.13.0', os: macos-26-intel }
     steps:
       - uses: actions/checkout@v7
       - name: Install lcov
@@ -331,6 +338,9 @@ jobs:
           # GitHub runners' (homebrew'd) gcc's only support arm64 (not x86-64) from macOS-15 onwards.
           # Note: if we attempt to use multiple archs, gcc will warn, but continue, resulting in later failures.
           elif [[ "${MATRIX_CC}" == 'gcc' ]]; then arch='arm64'
+          # Qt 6.13+ dropped Universal binaries with x86-64 support, keeping arm64 binaries only.
+          # Note, x86-64 binaries can still be built from source, but that's well outside the scope of this workflow.
+          elif [[ "${MATRIX_QT}" =~ 6\.([0-9]+)\.[0-9]+ && "${BASH_REMATCH[1]}" -ge 13 ]]; then arch='arm64'
           # Otherwise, default to universal binaries, where possible.
           else arch='arm64;x86_64'; fi
           tee -a "${GITHUB_ENV}" <<< "CMAKE_OSX_ARCHITECTURES=${arch}"
@@ -477,6 +487,7 @@ jobs:
           - 6.10.3
           - 6.11.3
           - 6.12.1
+          - 6.13.0
         os:
           - 11-arm
           - '2022'
@@ -539,6 +550,7 @@ jobs:
           - { arch: x86, qt: '6.10.3' }
           - { arch: x86, qt: '6.11.3' }
           - { arch: x86, qt: '6.12.1' }
+          - { arch: x86, qt: '6.13.0' }
           # Exclude MinGW (including LLVM) builds for x86-64 with Qt's earlier than 5.12, since the Qt online
           # installer (as used by aqtinstaller) did not include x86-64 binaries until Qt 5.12.
           - { arch: x86-64, qt: '5.9.9',  toolchain: llvm }
@@ -666,6 +678,11 @@ jobs:
           - { qt: '6.12.1',  toolchain: msvc,  arch: arm64,  aqtArch: win64_msvc2022_arm64_cross_compiled }
           - { qt: '6.12.1',  toolchain: msvc,  arch: arm64,  aqtArch: win64_msvc2022_arm64, os: 11-arm }
           - { qt: '6.12.1',  toolchain: msvc,  arch: x86-64, aqtArch: win64_msvc2022_64 }
+          - { qt: '6.13.0',  toolchain: llvm,  arch: x86-64, aqtArch: win64_llvm_mingw }
+          - { qt: '6.13.0',  toolchain: mingw, arch: x86-64, aqtArch: win64_mingw }
+          - { qt: '6.13.0',  toolchain: msvc,  arch: arm64,  aqtArch: win64_msvc2022_arm64_cross_compiled }
+          - { qt: '6.13.0',  toolchain: msvc,  arch: arm64,  aqtArch: win64_msvc2022_arm64, os: 11-arm }
+          - { qt: '6.13.0',  toolchain: msvc,  arch: x86-64, aqtArch: win64_msvc2022_64 }
           # Map the MSVC architecture.
           - { toolchain: msvc, arch: arm64,  msvcArch: amd64_arm64 }
           - { toolchain: msvc, arch: x86,    msvcArch: amd64_x86 }
@@ -681,17 +698,19 @@ jobs:
           - { toolchain: 'mingw', arch: x86-64, qt: '6.5.3',  aqtTools: 'tools_mingw1310' }
           - { toolchain: 'mingw', arch: x86-64, qt: '6.6.3',  aqtTools: 'tools_mingw1310' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.7.3',  aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.7.3',  aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.7.3',  aqtTools: 'tools_mingw1510' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.8.3',  aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.8.3',  aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.8.3',  aqtTools: 'tools_mingw1510' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.9.3',  aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.9.3',  aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.9.3',  aqtTools: 'tools_mingw1510' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.10.3', aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.10.3', aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.10.3', aqtTools: 'tools_mingw1510' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.11.3', aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.11.3', aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.11.3', aqtTools: 'tools_mingw1510' }
           - { toolchain: 'llvm',  arch: x86-64, qt: '6.12.1', aqtTools: 'tools_llvm_mingw1706' }
-          - { toolchain: 'mingw', arch: x86-64, qt: '6.12.1', aqtTools: 'tools_mingw1310' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.12.1', aqtTools: 'tools_mingw1510' }
+          - { toolchain: 'llvm',  arch: x86-64, qt: '6.13.0', aqtTools: 'tools_llvm_mingw1706' }
+          - { toolchain: 'mingw', arch: x86-64, qt: '6.13.0', aqtTools: 'tools_mingw1510' }
           ## Windows Server 2025-specific cases.
           - { os: '2025', toolchain: 'mingw', arch: x86, qt: '5.9.9',
               aqtTools: 'tools_mingw81,qt.tools.win32_mingw810' }
@@ -742,7 +761,7 @@ jobs:
           aqtsource: >- # Use aqtinstall HEAD when cross-compiling for ARM64 with Qt 6.10.x, or using Qt 6.11+
             ${{ matrix.os != '11-arm' &&
             ( (startsWith(matrix.qt, '6.10.') && matrix.arch == 'arm64') || startsWith(matrix.qt, '6.11.') ||
-              startsWith(matrix.qt, '6.12.') )
+              startsWith(matrix.qt, '6.12.') || startsWith(matrix.qt, '6.13.') )
             && 'git+https://github.com/miurahr/aqtinstall.git' || '' }}
           aqtversion: '>=3.2.0' # 3.2.0+ required for Qt 6.8+ support; https://github.com/miurahr/aqtinstall/issues/843
       - name: Upload aqtinstall log file

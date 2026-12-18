@@ -2,6 +2,10 @@
 
 ## 0.6.1 (_unreleased_)
 
+### Added
+
+- Support for Qt 6.13.0
+
 ### Changed
 
 - Upgrade to Qt 6.11.1 ([d00d967])
