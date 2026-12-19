@@ -14,7 +14,7 @@ env:
 
 jobs:
   lupdate:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Install Qt
         run: |
@@ -26,5 +26,5 @@ jobs:
       - name: Check translation files
         run: |
           cmake -S "${GITHUB_WORKSPACE}" -B "${RUNNER_TEMP}"
-          cmake --build "${RUNNER_TEMP}" --target {cli,QtPokit}_lupdate # \todo Include gui too, when relevant.
+          cmake --build "${RUNNER_TEMP}" --target update_translations
           [[ -z $(git status --porcelain | tee /dev/stderr || :) ]]

@@ -19,7 +19,7 @@ defaults:
 
 jobs:
   generate:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
         with:
@@ -31,7 +31,8 @@ jobs:
           sudo apt-mark hold firefox grub-efi-amd64-signed
           sudo apt update
           sudo apt upgrade
-          sudo apt install graphviz qtbase5{,-doc}-dev qtconnectivity5-{dev,doc-html} qttools5-dev{,-tools}
+          sudo apt install graphviz \
+            qt6-{base-{dev{,-tools},doc-dev},connectivity-{dev,doc-html},l10n-tools,tools-dev{,-tools}}
           curl --location --silent "${BASE_URL}${DOXYGEN_VERSION//./_}/doxygen-${DOXYGEN_VERSION}.linux.bin.tar.gz" |
             tar --extract --gzip --directory "${RUNNER_TEMP}"
           "${RUNNER_TEMP}/doxygen-${DOXYGEN_VERSION}/bin/doxygen" --version
