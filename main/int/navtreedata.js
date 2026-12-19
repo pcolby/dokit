@@ -73,12 +73,12 @@ var NAVTREEINDEX =
 "classDsoServicePrivate.html#acd230f4773256fa6cea38cb43ed65df1",
 "classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a822a755216a42f263e6b20e8edbd536b",
 "namespaceVoltageRange.html",
-"qt.html#DayOfWeek-enum",
+"qt.html#CursorShape-enum",
 "qt.html#Key-enum",
 "qt.html#Key-enum",
-"qt.html#MouseButton-enum",
+"qt.html#Modifier-enum",
 "qt.html#WidgetAttribute-enum",
-"structStatusService_1_1CharacteristicUuids.html"
+"stringliterals__p_8h.html#a2ffeed944ae7eb0f7c7f4df48bb614d4"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['updateinterval_0',['updateInterval',['https://doc.qt.io/qt-5/qtimeline.html#updateInterval-prop',1,'QTimeLine']]]
+  ['valid_0',['valid',['https://doc.qt.io/qt-6/qmimetype.html#valid-prop',1,'QMimeType']]]
 ];

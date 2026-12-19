@@ -63,11 +63,11 @@ var NAVTREEINDEX =
 "abstractpokitservice_8cpp.html",
 "functions_h.html",
 "qt.html#BrushStyle-enum",
-"qt.html#InputMethodQuery-enum",
+"qt.html#InputMethodHint-enum",
 "qt.html#Key-enum",
 "qt.html#Key-enum",
-"qt.html#ToolBarArea-enum",
-"structDataLoggerService_1_1Settings.html"
+"qt.html#TextInteractionFlag-enum",
+"qtcompare.html#compareThreeWay-3"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

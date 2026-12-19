@@ -6,7 +6,8 @@ var searchData=
   ['devicecommand_3',['DeviceCommand',['../classDeviceCommand.html',1,'']]],
   ['deviceinfoservice_4',['DeviceInfoService',['../classDeviceInfoService.html',1,'']]],
   ['deviceinfoserviceprivate_5',['DeviceInfoServicePrivate',['../classDeviceInfoServicePrivate.html',1,'']]],
-  ['dsocommand_6',['DsoCommand',['../classDsoCommand.html',1,'']]],
-  ['dsoservice_7',['DsoService',['../classDsoService.html',1,'']]],
-  ['dsoserviceprivate_8',['DsoServicePrivate',['../classDsoServicePrivate.html',1,'']]]
+  ['direntry_6',['DirEntry',['https://doc.qt.io/qt-6/qdirlisting-direntry.html',1,'QDirListing']]],
+  ['dsocommand_7',['DsoCommand',['../classDsoCommand.html',1,'']]],
+  ['dsoservice_8',['DsoService',['../classDsoService.html',1,'']]],
+  ['dsoserviceprivate_9',['DsoServicePrivate',['../classDsoServicePrivate.html',1,'']]]
 ];

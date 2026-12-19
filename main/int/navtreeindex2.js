@@ -247,7 +247,7 @@ var NAVTREEINDEX2 =
 "namespacePokitPro.html#ae6547e17145d57e3b18aa134e090d400":[4,0,4,12],
 "namespacePokitPro.html#afd55d7ea5f6a6781dd8416cd8a8c74a3":[4,0,4,11],
 "namespacePokitPro_1_1anonymous__namespace_02pokitpro_8cpp_03.html":[4,0,4,0],
-"namespaceResistanceRange.html":[4,0,7],
-"namespaceResistanceRange.html#a6f542c3fe27b9c58c03edc92ceab40ef":[4,0,7,1],
-"namespaceResistanceRange.html#af5acf674597a3fe0021d98d3a0d35342":[4,0,7,0]
+"namespaceResistanceRange.html":[4,0,12],
+"namespaceResistanceRange.html#a6f542c3fe27b9c58c03edc92ceab40ef":[4,0,12,1],
+"namespaceResistanceRange.html#af5acf674597a3fe0021d98d3a0d35342":[4,0,12,0]
 };

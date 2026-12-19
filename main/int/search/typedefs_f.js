@@ -1,18 +1,9 @@
 var searchData=
 [
-  ['q_5fpid_0',['Q_PID',['https://doc.qt.io/qt-5/qprocess.html#Q_PID-typedef',1,'QProcess']]],
-  ['qbytearraylistiterator_1',['QByteArrayListIterator',['https://doc.qt.io/qt-5/qbytearraylist.html#QByteArrayListIterator-typedef',1,'QByteArrayList']]],
-  ['qfileinfolist_2',['QFileInfoList',['https://doc.qt.io/qt-5/qfileinfo.html#QFileInfoList-typedef',1,'QFileInfo']]],
-  ['qlowenergyhandle_3',['QLowEnergyHandle',['https://doc.qt.io/qt-5/qbluetooth.html#QLowEnergyHandle-typedef',1,'QBluetooth']]],
-  ['qmodelindexlist_4',['QModelIndexList',['https://doc.qt.io/qt-5/qmodelindex.html#QModelIndexList-typedef',1,'QModelIndex']]],
-  ['qmutablebytearraylistiterator_5',['QMutableByteArrayListIterator',['https://doc.qt.io/qt-5/qbytearraylist.html#QMutableByteArrayListIterator-typedef',1,'QByteArrayList']]],
-  ['qmutablestringlistiterator_6',['QMutableStringListIterator',['https://doc.qt.io/qt-5/qstringlist.html#QMutableStringListIterator-typedef',1,'QStringList']]],
-  ['qobjectlist_7',['QObjectList',['https://doc.qt.io/qt-5/qobject.html#QObjectList-typedef',1,'QObject']]],
-  ['qstringlistiterator_8',['QStringListIterator',['https://doc.qt.io/qt-5/qstringlist.html#QStringListIterator-typedef',1,'QStringList']]],
-  ['qvarianthash_9',['QVariantHash',['https://doc.qt.io/qt-5/qvariant.html#QVariantHash-typedef',1,'QVariant']]],
-  ['qvariantlist_10',['QVariantList',['https://doc.qt.io/qt-5/qvariant.html#QVariantList-typedef',1,'QVariant']]],
-  ['qvariantmap_11',['QVariantMap',['https://doc.qt.io/qt-5/qvariant.html#QVariantMap-typedef',1,'QVariant']]],
-  ['qxmlstreamentitydeclarations_12',['QXmlStreamEntityDeclarations',['https://doc.qt.io/qt-5/qxmlstreamentitydeclaration.html#QXmlStreamEntityDeclarations-typedef',1,'QXmlStreamEntityDeclaration']]],
-  ['qxmlstreamnamespacedeclarations_13',['QXmlStreamNamespaceDeclarations',['https://doc.qt.io/qt-5/qxmlstreamnamespacedeclaration.html#QXmlStreamNamespaceDeclarations-typedef',1,'QXmlStreamNamespaceDeclaration']]],
-  ['qxmlstreamnotationdeclarations_14',['QXmlStreamNotationDeclarations',['https://doc.qt.io/qt-5/qxmlstreamnotationdeclaration.html#QXmlStreamNotationDeclarations-typedef',1,'QXmlStreamNotationDeclaration']]]
+  ['parameter_5ftype_0',['parameter_type',['https://doc.qt.io/qt-6/qlist.html#parameter_type-typedef',1,'QList']]],
+  ['patternoptions_1',['PatternOptions',['https://doc.qt.io/qt-6/qregularexpression.html#PatternOption-enum',1,'QRegularExpression']]],
+  ['permissions_2',['Permissions',['https://doc.qt.io/qt-6/qfiledevice.html#Permission-enum',1,'QFileDevice']]],
+  ['pointer_3',['pointer',['https://doc.qt.io/qt-6/qversionnumber.html#pointer-typedef',1,'QVersionNumber::pointer'],['https://doc.qt.io/qt-6/qutf8stringview.html#pointer-typedef',1,'QUtf8StringView::pointer'],['https://doc.qt.io/qt-6/qfuture-const-iterator.html#pointer-typedef',1,'QFuture::const_iterator::pointer'],['https://doc.qt.io/qt-6/qbytearrayview.html#pointer-typedef',1,'QByteArrayView::pointer'],['https://doc.qt.io/qt-6/qspan.html#pointer-typedef',1,'QSpan::pointer'],['https://doc.qt.io/qt-6/qdirlisting-const-iterator.html#pointer-typedef',1,'QDirListing::const_iterator::pointer'],['https://doc.qt.io/qt-6/qlist.html#pointer-typedef',1,'QList::pointer'],['https://doc.qt.io/qt-6/qcborarray.html#pointer-typedef',1,'QCborArray::pointer'],['https://doc.qt.io/qt-6/qjsonarray.html#pointer-typedef',1,'QJsonArray::pointer'],['https://doc.qt.io/qt-6/qlatin1stringview.html#pointer-typedef',1,'QLatin1StringView::pointer'],['https://doc.qt.io/qt-6/qset.html#pointer-typedef',1,'QSet::pointer'],['https://doc.qt.io/qt-6/qstringview.html#pointer-typedef',1,'QStringView::pointer'],['https://doc.qt.io/qt-6/qstring.html#pointer-typedef',1,'QString::pointer'],['https://doc.qt.io/qt-6/qstringtokenizer.html#pointer-typedef',1,'QStringTokenizer::pointer'],['https://doc.qt.io/qt-6/qvarlengtharray.html#pointer-typedef',1,'QVarLengthArray::pointer']]],
+  ['processeventsflags_4',['ProcessEventsFlags',['https://doc.qt.io/qt-6/qeventloop.html#ProcessEventsFlag-enum',1,'QEventLoop']]],
+  ['propertytypes_5',['PropertyTypes',['https://doc.qt.io/qt-6/qlowenergycharacteristic.html#PropertyType-enum',1,'QLowEnergyCharacteristic']]]
 ];

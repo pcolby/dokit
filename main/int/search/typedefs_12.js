@@ -1,8 +1,16 @@
 var searchData=
 [
-  ['textinteractionflags_0',['TextInteractionFlags',['https://doc.qt.io/qt-5/qt.html#TextInteractionFlag-enum',1,'Qt']]],
-  ['toolbarareas_1',['ToolBarAreas',['https://doc.qt.io/qt-5/qt.html#ToolBarArea-enum',1,'Qt']]],
-  ['touchpointstates_2',['TouchPointStates',['https://doc.qt.io/qt-5/qt.html#TouchPointState-enum',1,'Qt']]],
-  ['type_3',['Type',['https://doc.qt.io/qt-5/qexplicitlyshareddatapointer.html#Type-typedef',1,'QExplicitlySharedDataPointer::Type'],['https://doc.qt.io/qt-5/qglobalstatic.html#Type-typedef',1,'QGlobalStatic::Type'],['https://doc.qt.io/qt-5/qshareddatapointer.html#Type-typedef',1,'QSharedDataPointer::Type']]],
-  ['typeflags_4',['TypeFlags',['https://doc.qt.io/qt-5/qmetatype.html#TypeFlag-enum',1,'QMetaType']]]
+  ['samples_0',['Samples',['../classDataLoggerService.html#a4b0bdeebb95d622831a2c0690450e613',1,'DataLoggerService::Samples'],['../classDsoService.html#a3aebaedb7bf4c20d4ea205b984ef534e',1,'DsoService::Samples']]],
+  ['screenorientations_1',['ScreenOrientations',['https://doc.qt.io/qt-6/qt.html#ScreenOrientation-enum',1,'Qt']]],
+  ['sectionflags_2',['SectionFlags',['https://doc.qt.io/qt-6/qstring.html#SectionFlag-enum',1,'QString']]],
+  ['securityflags_3',['SecurityFlags',['https://doc.qt.io/qt-6/qbluetooth.html#Security-enum',1,'QBluetooth']]],
+  ['selectionflags_4',['SelectionFlags',['https://doc.qt.io/qt-6/qitemselectionmodel.html#SelectionFlag-enum',1,'QItemSelectionModel']]],
+  ['sentinel_5',['sentinel',['https://doc.qt.io/qt-6/qstringtokenizer.html#sentinel-typedef',1,'QStringTokenizer']]],
+  ['serviceclasses_6',['ServiceClasses',['https://doc.qt.io/qt-6/qbluetoothdeviceinfo.html#ServiceClass-enum',1,'QBluetoothDeviceInfo']]],
+  ['servicetypes_7',['ServiceTypes',['https://doc.qt.io/qt-6/qlowenergyservice.html#ServiceType-enum',1,'QLowEnergyService']]],
+  ['settingsmap_8',['SettingsMap',['https://doc.qt.io/qt-6/qsettings.html#SettingsMap-typedef',1,'QSettings']]],
+  ['size_5ftype_9',['size_type',['https://doc.qt.io/qt-6/qversionnumber.html#size_type-typedef',1,'QVersionNumber::size_type'],['https://doc.qt.io/qt-6/qmap.html#size_type-typedef',1,'QMap::size_type'],['https://doc.qt.io/qt-6/qutf8stringview.html#size_type-typedef',1,'QUtf8StringView::size_type'],['https://doc.qt.io/qt-6/qhash.html#size_type-typedef',1,'QHash::size_type'],['https://doc.qt.io/qt-6/qbytearrayview.html#size_type-typedef',1,'QByteArrayView::size_type'],['https://doc.qt.io/qt-6/qjniarraybase.html#size_type-typedef',1,'QJniArrayBase::size_type'],['https://doc.qt.io/qt-6/qspan.html#size_type-typedef',1,'QSpan::size_type'],['https://doc.qt.io/qt-6/qjsonobject.html#size_type-typedef',1,'QJsonObject::size_type'],['https://doc.qt.io/qt-6/qlist.html#size_type-typedef',1,'QList::size_type'],['https://doc.qt.io/qt-6/qcborarray.html#size_type-typedef',1,'QCborArray::size_type'],['https://doc.qt.io/qt-6/qjsonarray.html#size_type-typedef',1,'QJsonArray::size_type'],['https://doc.qt.io/qt-6/qlatin1stringview.html#size_type-typedef',1,'QLatin1StringView::size_type'],['https://doc.qt.io/qt-6/qcbormap.html#size_type-typedef',1,'QCborMap::size_type'],['https://doc.qt.io/qt-6/qmultimap.html#size_type-typedef',1,'QMultiMap::size_type'],['https://doc.qt.io/qt-6/qanystringview.html#size_type-typedef',1,'QAnyStringView::size_type'],['https://doc.qt.io/qt-6/qset.html#size_type-typedef',1,'QSet::size_type'],['https://doc.qt.io/qt-6/qstringview.html#size_type-typedef',1,'QStringView::size_type'],['https://doc.qt.io/qt-6/qstring.html#size_type-typedef',1,'QString::size_type'],['https://doc.qt.io/qt-6/qstringtokenizer.html#size_type-typedef',1,'QStringTokenizer::size_type'],['https://doc.qt.io/qt-6/qvarlengtharray.html#size_type-typedef',1,'QVarLengthArray::size_type']]],
+  ['sortflags_10',['SortFlags',['https://doc.qt.io/qt-6/qdir.html#SortFlag-enum',1,'QDir']]],
+  ['splitbehavior_11',['SplitBehavior',['https://doc.qt.io/qt-6/qt.html#SplitBehaviorFlags-enum',1,'Qt']]],
+  ['storage_5ftype_12',['storage_type',['https://doc.qt.io/qt-6/qutf8stringview.html#storage_type-typedef',1,'QUtf8StringView::storage_type'],['https://doc.qt.io/qt-6/qbytearrayview.html#storage_type-typedef',1,'QByteArrayView::storage_type'],['https://doc.qt.io/qt-6/qstringview.html#storage_type-typedef',1,'QStringView::storage_type']]]
 ];

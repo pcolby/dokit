@@ -13,7 +13,10 @@ var hierarchy =
     [ "PokitMeter::anonymous_namespace{pokitmeter.cpp}::Private", "classPokitMeter_1_1anonymous__namespace_02pokitmeter_8cpp_03_1_1Private.html", null ],
     [ "PokitPro::anonymous_namespace{pokitpro.cpp}::Private", "classPokitPro_1_1anonymous__namespace_02pokitpro_8cpp_03_1_1Private.html", null ],
     [ "Private", "classPrivate.html", null ],
-    [ "QObject", "https://doc.qt.io/qt-5/qobject.html", [
+    [ "QBluetoothDeviceDiscoveryAgent", "https://doc.qt.io/qt-6/qbluetoothdevicediscoveryagent.html", [
+      [ "PokitDiscoveryAgent", "classPokitDiscoveryAgent.html", null ]
+    ] ],
+    [ "QObject", "https://doc.qt.io/qt-6/qobject.html", [
       [ "AbstractCommand", "classAbstractCommand.html", [
         [ "DeviceCommand", "classDeviceCommand.html", [
           [ "CalibrateCommand", "classCalibrateCommand.html", null ],
@@ -48,10 +51,7 @@ var hierarchy =
       ] ],
       [ "PokitDevice", "classPokitDevice.html", null ],
       [ "PokitDevicePrivate", "classPokitDevicePrivate.html", null ],
-      [ "PokitDiscoveryAgentPrivate", "classPokitDiscoveryAgentPrivate.html", null ],
-      [ "QBluetoothDeviceDiscoveryAgent", "https://doc.qt.io/qt-5/qbluetoothdevicediscoveryagent.html", [
-        [ "PokitDiscoveryAgent", "classPokitDiscoveryAgent.html", null ]
-      ] ]
+      [ "PokitDiscoveryAgentPrivate", "classPokitDiscoveryAgentPrivate.html", null ]
     ] ],
     [ "Ratio", "structRatio.html", null ],
     [ "MultimeterService::Reading", "structMultimeterService_1_1Reading.html", null ],

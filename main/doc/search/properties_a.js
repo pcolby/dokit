@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['name_0',['name',['https://doc.qt.io/qt-5/qmimetype.html#name-prop',1,'QMimeType']]],
-  ['namespaceprocessing_1',['namespaceProcessing',['https://doc.qt.io/qt-5/qxmlstreamreader.html#namespaceProcessing-prop',1,'QXmlStreamReader']]]
+  ['objectname_0',['objectName',['https://doc.qt.io/qt-6/qobject.html#objectName-prop',1,'QObject']]],
+  ['organizationdomain_1',['organizationDomain',['https://doc.qt.io/qt-6/qcoreapplication.html#organizationDomain-prop',1,'QCoreApplication']]],
+  ['organizationname_2',['organizationName',['https://doc.qt.io/qt-6/qcoreapplication.html#organizationName-prop',1,'QCoreApplication']]]
 ];

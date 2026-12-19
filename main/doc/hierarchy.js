@@ -9,7 +9,10 @@ var hierarchy =
     [ "StatusService::DeviceCharacteristics", "structStatusService_1_1DeviceCharacteristics.html", null ],
     [ "DataLoggerService::Metadata", "structDataLoggerService_1_1Metadata.html", null ],
     [ "DsoService::Metadata", "structDsoService_1_1Metadata.html", null ],
-    [ "QObject", "https://doc.qt.io/qt-5/qobject.html", [
+    [ "QBluetoothDeviceDiscoveryAgent", "https://doc.qt.io/qt-6/qbluetoothdevicediscoveryagent.html", [
+      [ "PokitDiscoveryAgent", "classPokitDiscoveryAgent.html", null ]
+    ] ],
+    [ "QObject", "https://doc.qt.io/qt-6/qobject.html", [
       [ "AbstractPokitService", "classAbstractPokitService.html", [
         [ "CalibrationService", "classCalibrationService.html", null ],
         [ "DataLoggerService", "classDataLoggerService.html", null ],
@@ -18,10 +21,7 @@ var hierarchy =
         [ "MultimeterService", "classMultimeterService.html", null ],
         [ "StatusService", "classStatusService.html", null ]
       ] ],
-      [ "PokitDevice", "classPokitDevice.html", null ],
-      [ "QBluetoothDeviceDiscoveryAgent", "https://doc.qt.io/qt-5/qbluetoothdevicediscoveryagent.html", [
-        [ "PokitDiscoveryAgent", "classPokitDiscoveryAgent.html", null ]
-      ] ]
+      [ "PokitDevice", "classPokitDevice.html", null ]
     ] ],
     [ "MultimeterService::Reading", "structMultimeterService_1_1Reading.html", null ],
     [ "StatusService::ServiceUuids", "structStatusService_1_1ServiceUuids.html", null ],
