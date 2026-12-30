@@ -1,13 +1,12 @@
 var searchData=
 [
-  ['language_0',['Language',['https://doc.qt.io/qt-6/qlocale.html#Language-enum',1,'QLocale']]],
-  ['languagecodetype_1',['LanguageCodeType',['https://doc.qt.io/qt-6/qlocale.html#LanguageCodeType-enum',1,'QLocale']]],
-  ['launch_2',['Launch',['https://doc.qt.io/qt-6/qtfuture.html#Launch-enum',1,'QtFuture']]],
-  ['layoutchangehint_3',['LayoutChangeHint',['https://doc.qt.io/qt-6/qabstractitemmodel.html#LayoutChangeHint-enum',1,'QAbstractItemModel']]],
-  ['layoutdirection_4',['LayoutDirection',['https://doc.qt.io/qt-6/qt.html#LayoutDirection-enum',1,'Qt']]],
-  ['librarypath_5',['LibraryPath',['https://doc.qt.io/qt-6/qlibraryinfo.html#LibraryPath-enum',1,'QLibraryInfo']]],
-  ['loadhint_6',['LoadHint',['https://doc.qt.io/qt-6/qlibrary.html#LoadHint-enum',1,'QLibrary']]],
-  ['locateoption_7',['LocateOption',['https://doc.qt.io/qt-6/qstandardpaths.html#LocateOption-enum',1,'QStandardPaths']]],
-  ['lockerror_8',['LockError',['https://doc.qt.io/qt-6/qlockfile.html#LockError-enum',1,'QLockFile']]],
-  ['loggerstatus_9',['LoggerStatus',['../classDataLoggerService.html#a1a3a38ca8befc3de8121d795879140f6',1,'DataLoggerService']]]
+  ['multimeteraccurrent_0',['MultimeterAcCurrent',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a2531beafde4cd45ccd7c3cbaa3777681',1,'StatusService']]],
+  ['multimeteracvoltage_1',['MultimeterAcVoltage',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35ac5436b6539f4a0672077f7bc82afe76e',1,'StatusService']]],
+  ['multimetercontinuity_2',['MultimeterContinuity',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a08e57a78bddbe890c39f6ea84d9ff697',1,'StatusService']]],
+  ['multimeterdccurrent_3',['MultimeterDcCurrent',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a822a755216a42f263e6b20e8edbd536b',1,'StatusService']]],
+  ['multimeterdcvoltage_4',['MultimeterDcVoltage',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a460d1e2dcc6882dc5e0557f9ac227442',1,'StatusService']]],
+  ['multimeterdiode_5',['MultimeterDiode',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35ab1d9e2e752fecd6a87793d19b0315582',1,'StatusService']]],
+  ['multimeterresistance_6',['MultimeterResistance',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35aa44739725ce1db60f3612f375b280ac4',1,'StatusService']]],
+  ['multimetertemperature_7',['MultimeterTemperature',['../classStatusService.html#a50ae778be2cb8e49b85ef159be19af35a8c9853c1b8ace5cb84259e2b72ee1ec5',1,'StatusService']]],
+  ['multimode_8',['MultiMode',['../classStatusService.html#a6bb2f85b6df9942ee108c341f4162e1fa6295e8a4ca812df79186b50cc61f1f11',1,'StatusService']]]
 ];

@@ -1,6 +1,4 @@
 var searchData=
 [
-  ['highdpiscalefactorroundingpolicy_0',['HighDpiScaleFactorRoundingPolicy',['https://doc.qt.io/qt-6/qt.html#HighDpiScaleFactorRoundingPolicy-enum',1,'Qt']]],
-  ['hittestaccuracy_1',['HitTestAccuracy',['https://doc.qt.io/qt-6/qt.html#HitTestAccuracy-enum',1,'Qt']]],
-  ['hostmode_2',['HostMode',['https://doc.qt.io/qt-6/qbluetoothlocaldevice.html#HostMode-enum',1,'QBluetoothLocalDevice']]]
+  ['good_0',['Good',['../classStatusService.html#a26ca2c6e0c1127261cc28a778512bf68a0c6ad70beb3a7e76c3fc7adab7c46acc',1,'StatusService']]]
 ];

@@ -1,5 +1,30 @@
 var searchData=
 [
-  ['statusservice_2ecpp_0',['statusservice.cpp',['../statusservice_8cpp.html',1,'']]],
-  ['statusservice_2eh_1',['statusservice.h',['../statusservice_8h.html',1,'']]]
+  ['generate_0',['generate',['https://doc.qt.io/qt-6/qrandomgenerator.html#generate',1,'QRandomGenerator::generate()'],['https://doc.qt.io/qt-6/qrandomgenerator.html#generate-1',1,'QRandomGenerator::generate(ForwardIterator begin, ForwardIterator end)'],['https://doc.qt.io/qt-6/qrandomgenerator64.html#generate',1,'QRandomGenerator64::generate()']]],
+  ['generate64_1',['generate64',['https://doc.qt.io/qt-6/qrandomgenerator.html#generate64',1,'QRandomGenerator']]],
+  ['generatebyteordermark_2',['generateByteOrderMark',['https://doc.qt.io/qt-6/qtextstream.html#generateByteOrderMark',1,'QTextStream']]],
+  ['generatedouble_3',['generateDouble',['https://doc.qt.io/qt-6/qrandomgenerator.html#generateDouble',1,'QRandomGenerator']]],
+  ['genericiconname_4',['genericIconName',['https://doc.qt.io/qt-6/qmimetype.html#genericIconName-prop',1,'QMimeType']]],
+  ['get_5',['get',['https://doc.qt.io/qt-6/qpointer.html#get',1,'QPointer::get()'],['https://doc.qt.io/qt-6/qscopedpointer.html#get',1,'QScopedPointer::get()'],['https://doc.qt.io/qt-6/qsharedpointer.html#get',1,'QSharedPointer::get()'],['https://doc.qt.io/qt-6/qshareddatapointer.html#get',1,'QSharedDataPointer::get()'],['https://doc.qt.io/qt-6/qshareddatapointer.html#get-1',1,'QSharedDataPointer::get() const const'],['https://doc.qt.io/qt-6/qexplicitlyshareddatapointer.html#get',1,'QExplicitlySharedDataPointer::get()'],['https://doc.qt.io/qt-6/qvariant.html#get',1,'QVariant::get(QVariant &amp;v)'],['https://doc.qt.io/qt-6/qvariant.html#get-1',1,'QVariant::get(QVariant &amp;&amp;v)'],['https://doc.qt.io/qt-6/qvariant.html#get-2',1,'QVariant::get(const QVariant &amp;v)'],['https://doc.qt.io/qt-6/qvariant.html#get-3',1,'QVariant::get(const QVariant &amp;&amp;v)']]],
+  ['get_5fif_6',['get_if',['https://doc.qt.io/qt-6/qvariant.html#get_if',1,'QVariant::get_if(QVariant *v)'],['https://doc.qt.io/qt-6/qvariant.html#get_if-1',1,'QVariant::get_if(const QVariant *v)']]],
+  ['getchar_7',['getChar',['https://doc.qt.io/qt-6/qiodevice.html#getChar',1,'QIODevice']]],
+  ['getcoords_8',['getCoords',['https://doc.qt.io/qt-6/qrect.html#getCoords',1,'QRect::getCoords()'],['https://doc.qt.io/qt-6/qrectf.html#getCoords',1,'QRectF::getCoords()']]],
+  ['getdate_9',['getDate',['https://doc.qt.io/qt-6/qdate.html#getDate',1,'QDate']]],
+  ['getfield_10',['getField',['https://doc.qt.io/qt-6/qjniobject.html#getField',1,'QJniObject']]],
+  ['getjnienv_11',['getJniEnv',['https://doc.qt.io/qt-6/qjnienvironment.html#getJniEnv',1,'QJniEnvironment']]],
+  ['getlockinfo_12',['getLockInfo',['https://doc.qt.io/qt-6/qlockfile.html#getLockInfo',1,'QLockFile']]],
+  ['getobjectfield_13',['getObjectField',['https://doc.qt.io/qt-6/qjniobject.html#getObjectField',1,'QJniObject::getObjectField(const char *fieldName) const const'],['https://doc.qt.io/qt-6/qjniobject.html#getObjectField-1',1,'QJniObject::getObjectField(const char *fieldName, const char *signature) const const']]],
+  ['getrect_14',['getRect',['https://doc.qt.io/qt-6/qrect.html#getRect',1,'QRect::getRect()'],['https://doc.qt.io/qt-6/qrectf.html#getRect',1,'QRectF::getRect()']]],
+  ['getstaticfield_15',['getStaticField',['https://doc.qt.io/qt-6/qjniobject.html#getStaticField-1',1,'QJniObject::getStaticField(const char *className, const char *fieldName)'],['https://doc.qt.io/qt-6/qjniobject.html#getStaticField',1,'QJniObject::getStaticField(const char *fieldName)'],['https://doc.qt.io/qt-6/qjniobject.html#getStaticField-2',1,'QJniObject::getStaticField(jclass clazz, const char *fieldName)']]],
+  ['getstaticobjectfield_16',['getStaticObjectField',['https://doc.qt.io/qt-6/qjniobject.html#getStaticObjectField',1,'QJniObject::getStaticObjectField(const char *className, const char *fieldName)'],['https://doc.qt.io/qt-6/qjniobject.html#getStaticObjectField-2',1,'QJniObject::getStaticObjectField(const char *className, const char *fieldName, const char *signature)'],['https://doc.qt.io/qt-6/qjniobject.html#getStaticObjectField-1',1,'QJniObject::getStaticObjectField(jclass clazz, const char *fieldName)'],['https://doc.qt.io/qt-6/qjniobject.html#getStaticObjectField-3',1,'QJniObject::getStaticObjectField(jclass clazz, const char *fieldName, const char *signature)']]],
+  ['global_17',['global',['https://doc.qt.io/qt-6/qrandomgenerator.html#global',1,'QRandomGenerator']]],
+  ['globalinstance_18',['globalInstance',['https://doc.qt.io/qt-6/qthreadpool.html#globalInstance',1,'QThreadPool']]],
+  ['globalmatch_19',['globalMatch',['https://doc.qt.io/qt-6/qregularexpression-obsolete.html#globalMatch-1',1,'QRegularExpression::globalMatch(QStringView subjectView, qsizetype offset, QRegularExpression::MatchType matchType, QRegularExpression::MatchOptions matchOptions) const const'],['https://doc.qt.io/qt-6/qregularexpression.html#globalMatch',1,'QRegularExpression::globalMatch(const QString &amp;subject, qsizetype offset, QRegularExpression::MatchType matchType, QRegularExpression::MatchOptions matchOptions) const const']]],
+  ['globalmatchview_20',['globalMatchView',['https://doc.qt.io/qt-6/qregularexpression.html#globalMatchView',1,'QRegularExpression']]],
+  ['globalseed_21',['globalSeed',['https://doc.qt.io/qt-6/qhashseed.html#globalSeed',1,'QHashSeed']]],
+  ['globpatterns_22',['globPatterns',['https://doc.qt.io/qt-6/qmimetype.html#globPatterns-prop',1,'QMimeType']]],
+  ['group_23',['group',['https://doc.qt.io/qt-6/qfileinfo.html#group',1,'QFileInfo::group()'],['https://doc.qt.io/qt-6/qabstractanimation.html#group',1,'QAbstractAnimation::group()'],['https://doc.qt.io/qt-6/qsettings.html#group',1,'QSettings::group()']]],
+  ['groupid_24',['groupId',['https://doc.qt.io/qt-6/qfileinfo.html#groupId',1,'QFileInfo']]],
+  ['groupseparator_25',['groupSeparator',['https://doc.qt.io/qt-6/qlocale.html#groupSeparator',1,'QLocale']]],
+  ['grownby_26',['grownBy',['https://doc.qt.io/qt-6/qsize.html#grownBy',1,'QSize::grownBy()'],['https://doc.qt.io/qt-6/qsizef.html#grownBy',1,'QSizeF::grownBy()']]]
 ];

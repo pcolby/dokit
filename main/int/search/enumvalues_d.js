@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['nocontinuity_0',['NoContinuity',['../classMultimeterService.html#a43c735e6c80c4ada9bc8640d06fbe286aa47e2c0fd15eb75f65390f27f1107a86',1,'MultimeterService']]]
+  ['recursivefilteringenabled_0',['recursiveFilteringEnabled',['https://doc.qt.io/qt-6/qsortfilterproxymodel.html#recursiveFilteringEnabled-prop',1,'QSortFilterProxyModel']]],
+  ['remainingtime_1',['remainingTime',['https://doc.qt.io/qt-6/qtimer.html#remainingTime-prop',1,'QTimer::remainingTime'],['https://doc.qt.io/qt-6/qchronotimer.html#remainingTime-prop',1,'QChronoTimer::remainingTime']]],
+  ['rolenames_2',['roleNames',['https://doc.qt.io/qt-6/qrangemodel.html#roleNames-prop',1,'QRangeModel']]]
 ];

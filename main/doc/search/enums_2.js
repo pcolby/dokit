@@ -1,32 +1,4 @@
 var searchData=
 [
-  ['calltype_0',['CallType',['https://doc.qt.io/qt-6/qandroidbinder.html#CallType-enum',1,'QAndroidBinder']]],
-  ['capacitancerange_1',['CapacitanceRange',['../namespacePokitPro.html#adc67ba31bcd650dd7535939e42cec17a',1,'PokitPro']]],
-  ['casesensitivity_2',['CaseSensitivity',['https://doc.qt.io/qt-6/qt.html#CaseSensitivity-enum',1,'Qt']]],
-  ['category_3',['Category',['https://doc.qt.io/qt-6/qchar.html#Category-enum',1,'QChar']]],
-  ['characteristictype_4',['CharacteristicType',['https://doc.qt.io/qt-6/qbluetoothuuid.html#CharacteristicType-enum',1,'QBluetoothUuid']]],
-  ['chargingstatus_5',['ChargingStatus',['../classStatusService.html#af7f9dcc8c9cfa0a1cd9491b829234dc1',1,'StatusService']]],
-  ['checkindexoption_6',['CheckIndexOption',['https://doc.qt.io/qt-6/qabstractitemmodel.html#CheckIndexOption-enum',1,'QAbstractItemModel']]],
-  ['checkstate_7',['CheckState',['https://doc.qt.io/qt-6/qt.html#CheckState-enum',1,'Qt']]],
-  ['checksumtype_8',['ChecksumType',['https://doc.qt.io/qt-6/qt.html#ChecksumType-enum',1,'Qt']]],
-  ['clipoperation_9',['ClipOperation',['https://doc.qt.io/qt-6/qt.html#ClipOperation-enum',1,'Qt']]],
-  ['clocktype_10',['ClockType',['https://doc.qt.io/qt-6/qelapsedtimer.html#ClockType-enum',1,'QElapsedTimer']]],
-  ['code_11',['Code',['https://doc.qt.io/qt-6/qcborerror.html#Code-enum',1,'QCborError']]],
-  ['colorscheme_12',['ColorScheme',['https://doc.qt.io/qt-6/qt.html#ColorScheme-enum',1,'Qt']]],
-  ['command_13',['Command',['../classDataLoggerService.html#a8662772916319f96aa7aeb16c87665cc',1,'DataLoggerService::Command'],['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236',1,'DsoService::Command']]],
-  ['communicationmode_14',['CommunicationMode',['https://doc.qt.io/qt-6/qbluetoothpermission.html#CommunicationMode-enum',1,'QBluetoothPermission']]],
-  ['componentformattingoption_15',['ComponentFormattingOption',['https://doc.qt.io/qt-6/qurl.html#ComponentFormattingOption-enum',1,'QUrl']]],
-  ['compression_16',['Compression',['https://doc.qt.io/qt-6/qresource.html#Compression-enum',1,'QResource']]],
-  ['connectiontype_17',['ConnectionType',['https://doc.qt.io/qt-6/qt.html#ConnectionType-enum',1,'Qt']]],
-  ['contextmenupolicy_18',['ContextMenuPolicy',['https://doc.qt.io/qt-6/qt.html#ContextMenuPolicy-enum',1,'Qt']]],
-  ['contextmenutrigger_19',['ContextMenuTrigger',['https://doc.qt.io/qt-6/qt.html#ContextMenuTrigger-enum',1,'Qt']]],
-  ['controllerstate_20',['ControllerState',['https://doc.qt.io/qt-6/qlowenergycontroller.html#ControllerState-enum',1,'QLowEnergyController']]],
-  ['coordinatesystem_21',['CoordinateSystem',['https://doc.qt.io/qt-6/qt.html#CoordinateSystem-enum',1,'Qt']]],
-  ['coreconfiguration_22',['CoreConfiguration',['https://doc.qt.io/qt-6/qbluetoothdeviceinfo.html#CoreConfiguration-enum',1,'QBluetoothDeviceInfo']]],
-  ['corner_23',['Corner',['https://doc.qt.io/qt-6/qt.html#Corner-enum',1,'Qt']]],
-  ['country_24',['Country',['https://doc.qt.io/qt-6/qlocale.html#Country-enum',1,'QLocale']]],
-  ['currencysymbolformat_25',['CurrencySymbolFormat',['https://doc.qt.io/qt-6/qlocale.html#CurrencySymbolFormat-enum',1,'QLocale']]],
-  ['currentrange_26',['CurrentRange',['../namespacePokitMeter.html#a22b467360c970e645f6a111b34d50a92',1,'PokitMeter::CurrentRange'],['../namespacePokitPro.html#ac51059eb5a52fa362da01d4e2f44de21',1,'PokitPro::CurrentRange']]],
-  ['cursormovestyle_27',['CursorMoveStyle',['https://doc.qt.io/qt-6/qt.html#CursorMoveStyle-enum',1,'Qt']]],
-  ['cursorshape_28',['CursorShape',['https://doc.qt.io/qt-6/qt.html#CursorShape-enum',1,'Qt']]]
+  ['bufferfull_0',['BufferFull',['../classDataLoggerService.html#a1a3a38ca8befc3de8121d795879140f6a1a22c40923d2978b2a258720df650702',1,'DataLoggerService']]]
 ];

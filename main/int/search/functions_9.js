@@ -1,8 +1,23 @@
 var searchData=
 [
-  ['javavm_0',['javaVM',['https://doc.qt.io/qt-6/qjnienvironment.html#javaVM',1,'QJniEnvironment']]],
-  ['jnienv_1',['jniEnv',['https://doc.qt.io/qt-6/qjnienvironment.html#jniEnv',1,'QJniEnvironment']]],
-  ['join_2',['join',['https://doc.qt.io/qt-6/qbytearraylist.html#join',1,'QByteArrayList::join(QByteArrayView separator) const const'],['https://doc.qt.io/qt-6/qbytearraylist.html#join-1',1,'QByteArrayList::join(char separator) const const'],['https://doc.qt.io/qt-6/qbytearraylist.html#join-2',1,'QByteArrayList::join(const QByteArray &amp;separator) const const'],['https://doc.qt.io/qt-6/qstringlist.html#join-1',1,'QStringList::join(QChar separator) const const'],['https://doc.qt.io/qt-6/qstringlist.html#join-2',1,'QStringList::join(QLatin1StringView separator) const const'],['https://doc.qt.io/qt-6/qstringlist.html#join-3',1,'QStringList::join(QStringView separator) const const'],['https://doc.qt.io/qt-6/qstringlist.html#join',1,'QStringList::join(const QString &amp;separator) const const']]],
-  ['joiningtype_3',['joiningType',['https://doc.qt.io/qt-6/qchar.html#joiningType-1',1,'QChar::joiningType(char32_t ucs4)'],['https://doc.qt.io/qt-6/qchar.html#joiningType',1,'QChar::joiningType() const const']]],
-  ['junctiontarget_4',['junctionTarget',['https://doc.qt.io/qt-6/qfileinfo.html#junctionTarget',1,'QFileInfo']]]
+  ['jalali_0',['Jalali',['https://doc.qt.io/qt-6/qcalendar.html#System-enum',1,'QCalendar']]],
+  ['jamaica_1',['Jamaica',['https://doc.qt.io/qt-6/qlocale.html#Country-enum',1,'QLocale']]],
+  ['jamoscript_2',['JamoScript',['https://doc.qt.io/qt-6/qlocale.html#Script-enum',1,'QLocale']]],
+  ['japan_3',['Japan',['https://doc.qt.io/qt-6/qlocale.html#Country-enum',1,'QLocale']]],
+  ['japanese_4',['Japanese',['https://doc.qt.io/qt-6/qlocale.html#Language-enum',1,'QLocale']]],
+  ['japanesescript_5',['JapaneseScript',['https://doc.qt.io/qt-6/qlocale.html#Script-enum',1,'QLocale']]],
+  ['javanese_6',['Javanese',['https://doc.qt.io/qt-6/qlocale.html#Language-enum',1,'QLocale']]],
+  ['javanesescript_7',['JavaneseScript',['https://doc.qt.io/qt-6/qlocale.html#Script-enum',1,'QLocale']]],
+  ['jersey_8',['Jersey',['https://doc.qt.io/qt-6/qlocale.html#Country-enum',1,'QLocale']]],
+  ['jju_9',['Jju',['https://doc.qt.io/qt-6/qlocale.html#Language-enum',1,'QLocale']]],
+  ['joining_5fcausing_10',['Joining_Causing',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['joining_5fdual_11',['Joining_Dual',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['joining_5fleft_12',['Joining_Left',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['joining_5fnone_13',['Joining_None',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['joining_5fright_14',['Joining_Right',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['joining_5ftransparent_15',['Joining_Transparent',['https://doc.qt.io/qt-6/qchar.html#JoiningType-enum',1,'QChar']]],
+  ['jolafonyi_16',['JolaFonyi',['https://doc.qt.io/qt-6/qlocale.html#Language-enum',1,'QLocale']]],
+  ['jordan_17',['Jordan',['https://doc.qt.io/qt-6/qlocale.html#Country-enum',1,'QLocale']]],
+  ['joystickperipheral_18',['JoystickPeripheral',['https://doc.qt.io/qt-6/qbluetoothdeviceinfo.html#MinorPeripheralClass-enum',1,'QBluetoothDeviceInfo']]],
+  ['julian_19',['Julian',['https://doc.qt.io/qt-6/qcalendar.html#System-enum',1,'QCalendar']]]
 ];

@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['fallingedgetrigger_0',['FallingEdgeTrigger',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236af8818049ee541da5e1567511eafbe6f1',1,'DsoService']]],
-  ['freerunning_1',['FreeRunning',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236a75564fb3d5bebd9283b77cc37a30463f',1,'DsoService']]]
+  ['iconname_0',['iconName',['https://doc.qt.io/qt-6/qmimetype.html#iconName-prop',1,'QMimeType']]],
+  ['interval_1',['interval',['https://doc.qt.io/qt-6/qtimer.html#interval-prop',1,'QTimer::interval'],['https://doc.qt.io/qt-6/qchronotimer.html#interval-prop',1,'QChronoTimer::interval']]],
+  ['isdefault_2',['isDefault',['https://doc.qt.io/qt-6/qmimetype.html#isDefault-prop',1,'QMimeType']]],
+  ['issortlocaleaware_3',['isSortLocaleAware',['https://doc.qt.io/qt-6/qsortfilterproxymodel.html#isSortLocaleAware-prop',1,'QSortFilterProxyModel']]]
 ];

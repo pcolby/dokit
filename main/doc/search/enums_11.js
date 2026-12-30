@@ -1,11 +1,4 @@
 var searchData=
 [
-  ['readelementtextbehaviour_0',['ReadElementTextBehaviour',['https://doc.qt.io/qt-6/qxmlstreamreader.html#ReadElementTextBehaviour-enum',1,'QXmlStreamReader']]],
-  ['realnumbernotation_1',['RealNumberNotation',['https://doc.qt.io/qt-6/qtextstream.html#RealNumberNotation-enum',1,'QTextStream']]],
-  ['recursionmode_2',['RecursionMode',['https://doc.qt.io/qt-6/qreadwritelock.html#RecursionMode-enum',1,'QReadWriteLock']]],
-  ['remoteaddresstype_3',['RemoteAddressType',['https://doc.qt.io/qt-6/qlowenergycontroller.html#RemoteAddressType-enum',1,'QLowEnergyController']]],
-  ['resistancerange_4',['ResistanceRange',['../namespacePokitMeter.html#aacf3005969c4417f7eaeeeaf83d5e047',1,'PokitMeter::ResistanceRange'],['../namespacePokitPro.html#ac6fedf42d1268613f25da2b7c82832a7',1,'PokitPro::ResistanceRange']]],
-  ['returnbyvalueconstant_5',['ReturnByValueConstant',['https://doc.qt.io/qt-6/qt.html#ReturnByValueConstant-enum',1,'Qt']]],
-  ['role_6',['Role',['https://doc.qt.io/qt-6/qlowenergycontroller.html#Role-enum',1,'QLowEnergyController']]],
-  ['rowcategory_7',['RowCategory',['https://doc.qt.io/qt-6/qrangemodel.html#RowCategory-enum',1,'QRangeModel']]]
+  ['temperature_0',['Temperature',['../classDataLoggerService.html#ab7fc5073f8ab9d5e93ba7006df685771aee7a8e262285ed49ea1b4e4ae11525bd',1,'DataLoggerService::Temperature'],['../classMultimeterService.html#a51f66d0b81dace3115c5c68bc931eaeaaee7a8e262285ed49ea1b4e4ae11525bd',1,'MultimeterService::Temperature']]]
 ];

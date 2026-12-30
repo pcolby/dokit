@@ -1,5 +1,4 @@
 var searchData=
 [
-  ['key_0',['Key',['https://doc.qt.io/qt-6/qt.html#Key-enum',1,'Qt']]],
-  ['keyboardmodifier_1',['KeyboardModifier',['https://doc.qt.io/qt-6/qt.html#KeyboardModifier-enum',1,'Qt']]]
+  ['json_0',['Json',['../classAbstractCommand.html#aa2dadc72289ff2b0a02c1fb435f8a4dcaeed8d85b888a6c015834240885ee6333',1,'AbstractCommand']]]
 ];

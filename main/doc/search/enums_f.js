@@ -1,22 +1,8 @@
 var searchData=
 [
-  ['pairing_0',['Pairing',['https://doc.qt.io/qt-6/qbluetoothlocaldevice.html#Pairing-enum',1,'QBluetoothLocalDevice']]],
-  ['parseerror_1',['ParseError',['https://doc.qt.io/qt-6/qjsonparseerror.html#ParseError-enum',1,'QJsonParseError']]],
-  ['parsingmode_2',['ParsingMode',['https://doc.qt.io/qt-6/qurl.html#ParsingMode-enum',1,'QUrl']]],
-  ['patternoption_3',['PatternOption',['https://doc.qt.io/qt-6/qregularexpression.html#PatternOption-enum',1,'QRegularExpression']]],
-  ['pencapstyle_4',['PenCapStyle',['https://doc.qt.io/qt-6/qt.html#PenCapStyle-enum',1,'Qt']]],
-  ['penjoinstyle_5',['PenJoinStyle',['https://doc.qt.io/qt-6/qt.html#PenJoinStyle-enum',1,'Qt']]],
-  ['penstyle_6',['PenStyle',['https://doc.qt.io/qt-6/qt.html#PenStyle-enum',1,'Qt']]],
-  ['permission_7',['Permission',['https://doc.qt.io/qt-6/qfiledevice.html#Permission-enum',1,'QFileDevice']]],
-  ['permissionstatus_8',['PermissionStatus',['https://doc.qt.io/qt-6/qt.html#PermissionStatus-enum',1,'Qt']]],
-  ['pokitproduct_9',['PokitProduct',['../pokitproducts_8h.html#a0c4f628f68ce0432a6db11681a41fda4',1,'pokitproducts.h']]],
-  ['priority_10',['Priority',['https://doc.qt.io/qt-6/qthread.html#Priority-enum',1,'QThread']]],
-  ['processchannel_11',['ProcessChannel',['https://doc.qt.io/qt-6/qprocess.html#ProcessChannel-enum',1,'QProcess']]],
-  ['processchannelmode_12',['ProcessChannelMode',['https://doc.qt.io/qt-6/qprocess.html#ProcessChannelMode-enum',1,'QProcess']]],
-  ['processerror_13',['ProcessError',['https://doc.qt.io/qt-6/qprocess.html#ProcessError-enum',1,'QProcess']]],
-  ['processeventsflag_14',['ProcessEventsFlag',['https://doc.qt.io/qt-6/qeventloop.html#ProcessEventsFlag-enum',1,'QEventLoop']]],
-  ['processstate_15',['ProcessState',['https://doc.qt.io/qt-6/qprocess.html#ProcessState-enum',1,'QProcess']]],
-  ['propertytype_16',['PropertyType',['https://doc.qt.io/qt-6/qlowenergycharacteristic.html#PropertyType-enum',1,'QLowEnergyCharacteristic']]],
-  ['protocol_17',['Protocol',['https://doc.qt.io/qt-6/qbluetoothserviceinfo.html#Protocol-enum',1,'QBluetoothServiceInfo']]],
-  ['protocoluuid_18',['ProtocolUuid',['https://doc.qt.io/qt-6/qbluetoothuuid.html#ProtocolUuid-enum',1,'QBluetoothUuid']]]
+  ['refresh_0',['Refresh',['../classDataLoggerService.html#a8662772916319f96aa7aeb16c87665cca63a6a88c066880c5ac42394a22803ca6',1,'DataLoggerService']]],
+  ['released_1',['Released',['../classStatusService.html#a14dc19e0faab66a66e89abebe41082ebaea1e34304a5d8ffa7c9b0ed8ede4ef1a',1,'StatusService']]],
+  ['resenddata_2',['ResendData',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236a676ab69ae5c380c4f21bf22256fb6ff6',1,'DsoService']]],
+  ['resistance_3',['Resistance',['../classMultimeterService.html#a51f66d0b81dace3115c5c68bc931eaeaa9db444f7a3b8ba8f817647de53b7a6fe',1,'MultimeterService']]],
+  ['risingedgetrigger_4',['RisingEdgeTrigger',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236adbf4d21ae7c8f69c3a9375d0d16613d6',1,'DsoService']]]
 ];

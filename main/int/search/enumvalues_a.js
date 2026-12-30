@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['json_0',['Json',['../classAbstractCommand.html#aa2dadc72289ff2b0a02c1fb435f8a4dcaeed8d85b888a6c015834240885ee6333',1,'AbstractCommand']]]
+  ['objectname_0',['objectName',['https://doc.qt.io/qt-6/qobject.html#objectName-prop',1,'QObject']]],
+  ['organizationdomain_1',['organizationDomain',['https://doc.qt.io/qt-6/qcoreapplication.html#organizationDomain-prop',1,'QCoreApplication']]],
+  ['organizationname_2',['organizationName',['https://doc.qt.io/qt-6/qcoreapplication.html#organizationName-prop',1,'QCoreApplication']]]
 ];

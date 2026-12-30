@@ -234,7 +234,7 @@ var searchData=
   ['minorversion_231',['minorVersion',['https://doc.qt.io/qt-6/qversionnumber.html#minorVersion',1,'QVersionNumber::minorVersion()'],['https://doc.qt.io/qt-6/qoperatingsystemversion.html#minorVersion',1,'QOperatingSystemVersion::minorVersion()'],['https://doc.qt.io/qt-6/qtyperevision.html#minorVersion',1,'QTypeRevision::minorVersion()']]],
   ['minorwearableclass_232',['MinorWearableClass',['https://doc.qt.io/qt-6/qbluetoothdeviceinfo.html#MinorWearableClass-enum',1,'QBluetoothDeviceInfo']]],
   ['minrange_233',['minRange',['../classDeviceCommand.html#abb9d2e113e372130dca9360791e7ce5b',1,'DeviceCommand']]],
-  ['minrangefunc_234',['minRangeFunc',['../classDsoCommand.html#ab9826099bed11e6ab33d5ebf6f2edb3b',1,'DsoCommand::minRangeFunc'],['../classLoggerStartCommand.html#a4df5edfd2edf6bd82fec311cd8d73b59',1,'LoggerStartCommand::minRangeFunc'],['../classMeterCommand.html#aaabbd433c25bdccb5d097baffd4af8cc',1,'MeterCommand::minRangeFunc']]],
+  ['minrangefunc_234',['minRangeFunc',['../classDsoCommand.html#a24309dd456a3595b034f45cae208b61c',1,'DsoCommand::minRangeFunc'],['../classLoggerStartCommand.html#abde1ca7823faf7bb3459f0706756ea44',1,'LoggerStartCommand::minRangeFunc'],['../classMeterCommand.html#aed2c787884f9f1c0359010036e637829',1,'MeterCommand::minRangeFunc']]],
   ['minresistancerange_235',['minResistanceRange',['../classDeviceCommand.html#a1ce3ce094a91ec500e9d50e620b0cc6d',1,'DeviceCommand']]],
   ['minute_236',['minute',['https://doc.qt.io/qt-6/qtime.html#minute',1,'QTime']]],
   ['minvoltagerange_237',['minVoltageRange',['../classDeviceCommand.html#a92f7e61dff3d28eda856ea4f95e828fe',1,'DeviceCommand']]],

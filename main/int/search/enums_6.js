@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['gestureflag_0',['GestureFlag',['https://doc.qt.io/qt-6/qt.html#GestureFlag-enum',1,'Qt']]],
-  ['gesturestate_1',['GestureState',['https://doc.qt.io/qt-6/qt.html#GestureState-enum',1,'Qt']]],
-  ['gesturetype_2',['GestureType',['https://doc.qt.io/qt-6/qt.html#GestureType-enum',1,'Qt']]],
-  ['globalcolor_3',['GlobalColor',['https://doc.qt.io/qt-6/qt.html#GlobalColor-enum',1,'Qt']]]
+  ['fallingedgetrigger_0',['FallingEdgeTrigger',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236af8818049ee541da5e1567511eafbe6f1',1,'DsoService']]],
+  ['freerunning_1',['FreeRunning',['../classDsoService.html#af2baee0dc3fa5e308be06c691dece236a75564fb3d5bebd9283b77cc37a30463f',1,'DsoService']]]
 ];

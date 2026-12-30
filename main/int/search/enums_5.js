@@ -1,20 +1,5 @@
 var searchData=
 [
-  ['field_0',['Field',['https://doc.qt.io/qt-6/qbluetoothdeviceinfo.html#Field-enum',1,'QBluetoothDeviceInfo']]],
-  ['fieldalignment_1',['FieldAlignment',['https://doc.qt.io/qt-6/qtextstream.html#FieldAlignment-enum',1,'QTextStream']]],
-  ['fileerror_2',['FileError',['https://doc.qt.io/qt-6/qfiledevice.html#FileError-enum',1,'QFileDevice']]],
-  ['filehandleflag_3',['FileHandleFlag',['https://doc.qt.io/qt-6/qfiledevice.html#FileHandleFlag-enum',1,'QFileDevice']]],
-  ['filetime_4',['FileTime',['https://doc.qt.io/qt-6/qfiledevice.html#FileTime-enum',1,'QFileDevice']]],
-  ['fillrule_5',['FillRule',['https://doc.qt.io/qt-6/qt.html#FillRule-enum',1,'Qt']]],
-  ['filter_6',['Filter',['https://doc.qt.io/qt-6/qdir.html#Filter-enum',1,'QDir']]],
-  ['filterpolicy_7',['FilterPolicy',['https://doc.qt.io/qt-6/qlowenergyadvertisingparameters.html#FilterPolicy-enum',1,'QLowEnergyAdvertisingParameters']]],
-  ['findchildoption_8',['FindChildOption',['https://doc.qt.io/qt-6/qt.html#FindChildOption-enum',1,'Qt']]],
-  ['flag_9',['Flag',['https://doc.qt.io/qt-6/qcommandlineoption.html#Flag-enum',1,'QCommandLineOption::Flag'],['https://doc.qt.io/qt-6/qstringconverter.html#Flag-enum',1,'QStringConverter::Flag']]],
-  ['floatingpointprecision_10',['FloatingPointPrecision',['https://doc.qt.io/qt-6/qdatastream.html#FloatingPointPrecision-enum',1,'QDataStream']]],
-  ['floatingpointprecisionoption_11',['FloatingPointPrecisionOption',['https://doc.qt.io/qt-6/qlocale.html#FloatingPointPrecisionOption-enum',1,'QLocale']]],
-  ['focuspolicy_12',['FocusPolicy',['https://doc.qt.io/qt-6/qt.html#FocusPolicy-enum',1,'Qt']]],
-  ['focusreason_13',['FocusReason',['https://doc.qt.io/qt-6/qt.html#FocusReason-enum',1,'Qt']]],
-  ['foreverconstant_14',['ForeverConstant',['https://doc.qt.io/qt-6/qdeadlinetimer.html#ForeverConstant-enum',1,'QDeadlineTimer']]],
-  ['format_15',['Format',['https://doc.qt.io/qt-6/qsettings.html#Format-enum',1,'QSettings']]],
-  ['formattype_16',['FormatType',['https://doc.qt.io/qt-6/qlocale.html#FormatType-enum',1,'QLocale']]]
+  ['error_0',['Error',['../classDataLoggerService.html#a1a3a38ca8befc3de8121d795879140f6a902b0d55fddef6f8d651fe1035b7d4bd',1,'DataLoggerService::Error'],['../classDsoService.html#aaa4e080d3d3e444dabf9d7117561905da902b0d55fddef6f8d651fe1035b7d4bd',1,'DsoService::Error'],['../classMultimeterService.html#a43c735e6c80c4ada9bc8640d06fbe286a902b0d55fddef6f8d651fe1035b7d4bd',1,'MultimeterService::Error']]],
+  ['externaltemperature_1',['ExternalTemperature',['../classMultimeterService.html#a51f66d0b81dace3115c5c68bc931eaeaa8d6937c3adb213bd7b7beb575aa17687',1,'MultimeterService']]]
 ];

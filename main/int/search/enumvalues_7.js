@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['good_0',['Good',['../classStatusService.html#a26ca2c6e0c1127261cc28a778512bf68a0c6ad70beb3a7e76c3fc7adab7c46acc',1,'StatusService']]]
+  ['loadhints_0',['loadHints',['https://doc.qt.io/qt-6/qlibrary.html#loadHints-prop',1,'QLibrary::loadHints'],['https://doc.qt.io/qt-6/qpluginloader.html#loadHints-prop',1,'QPluginLoader::loadHints']]],
+  ['loopcount_1',['loopCount',['https://doc.qt.io/qt-6/qabstractanimation.html#loopCount-prop',1,'QAbstractAnimation::loopCount'],['https://doc.qt.io/qt-6/qtimeline.html#loopCount-prop',1,'QTimeLine::loopCount']]]
 ];
