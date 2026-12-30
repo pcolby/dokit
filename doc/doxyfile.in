@@ -1,4 +1,4 @@
-# Doxyfile 1.18.0
+# Doxyfile 1.19.0
 
 # This file describes the settings to be used by the documentation system
 # Doxygen (www.doxygen.org) for a project.
@@ -492,6 +492,26 @@ INLINE_GROUPED_CLASSES = NO
 
 INLINE_SIMPLE_STRUCTS  = NO
 
+# Determines how tag-less (anonymous) structs and unions used as members are
+# named in the documentation and the XML output. This concerns anonymous
+# compounds contained in classes, namespaces or at file scope; the container
+# scope is used as a prefix. <ul> <li> marker: the anonymous type is referred to
+# via its anonymous-scope marker and the member name, e.g.
+# Struct::[struct].member or Struct::[union].member. This is the default as used
+# since release 1.18.</li> <li> flat: the anonymous type is referred to via its
+# flattened scope and the member name, e.g. Struct.member. This matches the
+# naming used before release 1.18 and is friendlier for consumers of the XML
+# output (e.g. documentation generators) that cannot handle type names starting
+# with a '[' character.</li> </ul> Anonymous enums are not affected: they always
+# keep the anchor-style naming used for enum members.
+# Possible values are: marker reference the anonymous type by its anonymous-
+# scope marker and the member name, e.g. Struct::[struct].member and flat
+# reference the anonymous type by its flattened scope and the member name, e.g.
+# Struct.member; avoids names starting with a '[' character.
+# The default value is: marker.
+
+TAGLESS_NAMESTYLE      = marker
+
 # When TYPEDEF_HIDES_STRUCT tag is enabled, a typedef of a struct, union, or
 # enum is documented as struct, union, or enum with the name of the typedef. So
 # typedef struct TypeS {} TypeT, will appear in the documentation as a struct
@@ -764,7 +784,9 @@ SORT_BY_SCOPE_NAME     = NO
 # the prototype and the implementation of a member function even if there is
 # only one candidate or it is obvious which candidate to choose by doing a
 # simple string match. By disabling STRICT_PROTO_MATCHING Doxygen will still
-# accept a match between prototype and implementation in such cases.
+# accept a match between prototype and implementation in such cases. For C++
+# member definitions, it can also match an unresolved unqualified type against a
+# qualified type when exactly one overload matches.
 # The default value is: NO.
 
 STRICT_PROTO_MATCHING  = NO
@@ -1172,6 +1194,8 @@ INPUT_FILTER           =
 # filters are used. If the FILTER_PATTERNS tag is empty or if none of the
 # patterns match the file name, INPUT_FILTER is applied.
 #
+# Note: For files without extension you can use no_extension as a placeholder.
+#
 # Note that for custom extensions or not directly supported extensions you also
 # need to set EXTENSION_MAPPING for the extension otherwise the files are not
 # properly processed by Doxygen.
@@ -1186,7 +1210,7 @@ FILTER_PATTERNS        =
 FILTER_SOURCE_FILES    = NO
 
 # The FILTER_SOURCE_PATTERNS tag can be used to specify source filters per file
-# pattern. A pattern will override the setting for FILTER_PATTERN (if any) and
+# pattern. A pattern will override the setting for FILTER_PATTERNS (if any) and
 # it is also possible to disable source filtering for a specific pattern using
 # *.ext= (so without naming a filter).
 # This tag requires that the tag FILTER_SOURCE_FILES is set to YES.
@@ -1364,6 +1388,22 @@ ALPHABETICAL_INDEX     = YES
 # This tag requires that the tag ALPHABETICAL_INDEX is set to YES.
 
 IGNORE_PREFIX          =
+
+#---------------------------------------------------------------------------
+# Configuration options related to the CompilerExplorer integration
+#---------------------------------------------------------------------------
+
+# If the COMPILER_EXPLORER tag is set to YES, the \ce options in the \snippet,
+# \include, \code and \example commands are available.
+# The default value is: NO.
+
+COMPILER_EXPLORER      = NO
+
+# The COMPILER_EXPLORER_PATH tag can be used to specify one or more directories
+# that contain .json files for the "client state" to the \ce option in the
+# \snippet, \include, \code and \example commands.
+
+COMPILER_EXPLORER_PATH =
 
 #---------------------------------------------------------------------------
 # Configuration options related to the HTML output
@@ -1915,7 +1955,7 @@ MATHJAX_VERSION        = MathJax_2
 # https://docs.mathjax.org/en/v2.7/output.html), MathJax version 3 (see:
 # https://docs.mathjax.org/en/v3.2/output/index.html) and MathJax version 4
 # (see:
-# https://docs.mathjax.org/en/v4.0/output/index.htm).
+# https://docs.mathjax.org/en/v4.0/output/index.html).
 # Possible values are: HTML-CSS (which is slower, but has the best
 # compatibility. This is the name for Mathjax version 2, for MathJax version 3
 # this will be translated into chtml), NativeMML (i.e. MathML. Only supported
@@ -2123,8 +2163,8 @@ COMPACT_LATEX          = NO
 
 # The PAPER_TYPE tag can be used to set the paper type that is used by the
 # printer.
-# Possible values are: a4 (210 x 297 mm), letter (8.5 x 11 inches), legal (8.5 x
-# 14 inches) and executive (7.25 x 10.5 inches).
+# Possible values are: a4 (210 x 297 mm), a3 (297 x 420 mm), letter (8.5 x 11
+# inches), legal (8.5 x 14 inches) and executive (7.25 x 10.5 inches).
 # The default value is: a4.
 # This tag requires that the tag GENERATE_LATEX is set to YES.
 
@@ -2921,8 +2961,31 @@ DIAFILE_DIRS           =
 # to be used. If left blank, it is assumed PlantUML is not used or called during
 # a preprocessing step. Doxygen will generate a warning when it encounters a
 # \startuml command in this case and will not generate output for the diagram.
+#
+# Note that this tag is not used when PLANTUML_TOOL is set.
 
 PLANTUML_JAR_PATH      =
+
+# When using PlantUML, the PLANTUML_JAVA_PATH tag can be used to specify the
+# java executable that is used to run the jar file given via PLANTUML_JAR_PATH.
+# If left blank, the java executable of the Java runtime environment the
+# JAVA_HOME environment variable points to is used, if that variable is set, and
+# otherwise the java executable is searched for in the default search path.
+#
+# Note that this tag is not used when PLANTUML_TOOL is set.
+
+PLANTUML_JAVA_PATH     =
+
+# The PLANTUML_TOOL tag can be used to specify a PlantUML executable, e.g. a
+# PlantUML native image or a script wrapping PlantUML, that is run instead of
+# the jar file given via PLANTUML_JAR_PATH. As such an executable does not need
+# a Java runtime environment, the tags PLANTUML_JAR_PATH and PLANTUML_JAVA_PATH
+# are not used in this case.
+#
+# Note that the paths given via PLANTUML_INCLUDE_PATH are passed to the
+# executable by means of the PLANTUML_INCLUDE_PATH environment variable.
+
+PLANTUML_TOOL          =
 
 # When using PlantUML, the PLANTUML_CFG_FILE tag can be used to specify a
 # configuration file for PlantUML.
