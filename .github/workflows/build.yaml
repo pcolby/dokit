@@ -25,6 +25,7 @@ defaults:
 jobs:
   linux:
     runs-on: ubuntu-${{ matrix.os }}${{ matrix.arch == 'arm64' && '-arm' || '' }}
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
@@ -465,6 +466,7 @@ jobs:
     defaults:
       run:
         shell: cmd
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
